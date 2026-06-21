@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ข้อมูลนักศึกษา | CT519</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            max-width: 440px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: #fff;
+            color: #764ba2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+            margin: 0 auto 16px;
+        }
+
+        .header h1 {
+            font-size: 22px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            margin-top: 4px;
+            font-size: 14px;
+        }
+
+        .info {
+            padding: 24px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 4px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .value {
+            color: #333;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .footer {
+            background: #f7f7f7;
+            text-align: center;
+            padding: 16px;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="avatar">บ</div>
+            <h1>บัญชี เดฟ</h1>
+            <p>นักศึกษาวิศวกรรมคอมพิวเตอร์</p>
+        </div>
+        <div class="info">
+            <div class="info-row">
+                <span class="label">รหัสนักศึกษา</span>
+                <span class="value">68130712</span>
+            </div>
+            <div class="info-row">
+                <span class="label">คณะ</span>
+                <span class="value">วิศวกรรมศาสตร์</span>
+            </div>
+            <div class="info-row">
+                <span class="label">สาขา</span>
+                <span class="value">วิศวกรรมคอมพิวเตอร์</span>
+            </div>
+            <div class="info-row">
+                <span class="label">รายวิชา</span>
+                <span class="value">CT519 การประมวลผลคลาวด์</span>
+            </div>
+            <div class="info-row">
+                <span class="label">เทคโนโลยี</span>
+                <span class="value">Nginx + Docker</span>
+            </div>
+        </div>
+        <div class="footer">
+            Deployed with Nginx on Docker &middot; 2026
+        </div>
+    </div>
+</body>
+
+</html>
